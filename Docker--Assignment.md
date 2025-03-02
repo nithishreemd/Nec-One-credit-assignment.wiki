@@ -10,7 +10,12 @@
 
 
 **Name, Register_number and Departmeant in API**
+
+
 ![Screenshot 2025-03-02 231116](https://github.com/user-attachments/assets/1ea7d750-fea8-4438-bcac-82fb6384aac3)
+![Screenshot 2025-03-02 231140](https://github.com/user-attachments/assets/510dee68-37f3-43c7-9647-ddf9564e72b0)
+![Screenshot 2025-03-02 231159](https://github.com/user-attachments/assets/5107c703-81cf-4128-86f4-950b218e8423)
+
 
 
 
