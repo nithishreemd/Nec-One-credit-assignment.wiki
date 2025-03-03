@@ -94,3 +94,12 @@ docker push nithimahesh/22itl09-ml-model
 ----------------------------------------------------------------------------------------------------------------------------------------------
 **Docker compose**
 
+![image](https://github.com/user-attachments/assets/197b0079-edc3-407b-8adc-52de1353e423)
+
+![image](https://github.com/user-attachments/assets/e0537f65-e5f2-49ca-b564-0ed88b8ce1c3)
+
+![image](https://github.com/user-attachments/assets/afb259eb-35f7-4ead-aee1-6f6e5767bb7b)
+
+
+
+
